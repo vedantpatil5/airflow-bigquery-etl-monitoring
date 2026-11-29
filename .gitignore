@@ -1,0 +1,16 @@
+# Google Cloud credentials
+config/gcp-key.json
+
+# Airflow logs
+logs/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local generated data
+weather_staging.csv
+config/airflow.cfg
